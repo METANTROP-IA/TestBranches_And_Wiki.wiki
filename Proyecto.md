@@ -1,3 +1,3 @@
-# Definicion del proyecto
+# Explicacion del proyecto
 
 En este apartado puedes ver la explicacion del proyecto
